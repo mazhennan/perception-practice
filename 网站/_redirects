@@ -1,0 +1,2 @@
+# www → 主域名 301 永久重定向
+https://www.perceptionpractice.net/*  https://perceptionpractice.net/:splat  301!
